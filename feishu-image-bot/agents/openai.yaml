@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feishu Image Bot"
+  short_description: "Build and debug Feishu image bots"
+  default_prompt: "Use $feishu-image-bot to implement or debug a Feishu bot that handles @mentions, downloads image messages, analyzes them through Claude Code CLI, and sends replies back to the chat."
